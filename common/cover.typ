@@ -62,13 +62,13 @@
       #align(center, [#grid(
         columns: (auto, auto),
         rows: auto,
-        align: (left, left),
-        column-gutter: 5em,
+        align: (right, left),
+        column-gutter: 2em,
         row-gutter: 1em,
-        [#text(size: 12pt)[First Reviewer:]],
+        [#text(size: 12pt)[Referees:]],
         [#text(size: 12pt)[#reviewerOne]],
 
-        { if reviewerTwo != none [#text(size: 12pt)[Second Reviewer:]] },
+        [],
         { if reviewerTwo != none [#text(size: 12pt)[#reviewerTwo]] },
 
         grid.cell(colspan: 2, v(1em)),
@@ -76,11 +76,11 @@
         {
           if advisorTwo == none [#text(size: 12pt)[Advisor:]] else [#text(
             size: 12pt,
-          )[First Advisor:]]
+          )[Advisor:]]
         },
         [#text(size: 12pt)[#advisorOne]],
 
-        { if advisorTwo != none [#text(size: 12pt)[Second Advisor:]] },
+        [],
         { if advisorTwo != none [#text(size: 12pt)[#advisorTwo]] },
       )])
     ]
@@ -91,7 +91,7 @@
           rows: auto,
           column-gutter: 2.5em,
           align: (left, right),
-          [Completion period:], [#completionPeriod],
+          [Duration:], [#completionPeriod],
         )
       ]
     ]

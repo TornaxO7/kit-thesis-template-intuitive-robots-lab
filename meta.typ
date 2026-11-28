@@ -17,4 +17,4 @@
 #let instituteTwo = [Intuitive Robots Lab (IRL)]
 
 #let statutoryDeclarationPlaceAndDate = [Karlsruhe, February 31, 2024]
-#let completionPeriod = [30. February 2024 --- 31. February 2024]
+#let completionPeriod = [February 1#super[st] 2024 --- February 28#super[th] 2024]
