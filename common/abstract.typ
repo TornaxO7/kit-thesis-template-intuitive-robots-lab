@@ -1,25 +1,25 @@
 #[
-  #v(2.5cm)
+  #v(4.8cm)
   #set text(
-    font: "Arial",
-    size: 18pt,
+    font: "Liberation Sans",
+    size: 15pt,
   )
-  = Abstract
-  #v(0.75em)
+  = Zusammenfassung
+  #v(4em)
 ]
 
-English version.
+Deutsche version
 
 #pagebreak(to: "odd")
 
 #[
-  #v(2.5cm)
+  #v(4.8cm)
   #set text(
-    font: "Arial",
-    size: 18pt,
+    font: "Liberation Sans",
+    size: 15pt,
   )
-  = Zusammenfassung
-  #v(0.75em)
+  = Abstract
+  #v(4em)
 ]
 
-Deutsche Version.
+Englisch

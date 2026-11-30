@@ -11,7 +11,7 @@
     top-right: 15pt,
     bottom-left: 15pt,
   ),
-  stroke: rgb("#8a8a8a") + 1pt,
+  stroke: rgb("#000000") + 1pt,
   inset: 1cm,
   [
     #set text(weight: "bold")
@@ -20,8 +20,7 @@
       columns: (50%, 50%),
       rows: auto,
       align: (left, right),
-      image("../assets/Logo_KIT.svg", width: 115pt),
-      image("../assets/IRL_Logo_Light_blue.svg", width: 130pt),
+      image("../assets/Logo_KIT.svg", width: 115pt), image("../assets/IRL_Logo_Light_blue.svg", width: 130pt),
     )
 
     #pad(top: 75pt)[
@@ -65,8 +64,7 @@
         align: (right, left),
         column-gutter: 2em,
         row-gutter: 1em,
-        [#text(size: 12pt)[Referees:]],
-        [#text(size: 12pt)[#reviewerOne]],
+        [#text(size: 12pt)[Referees:]], [#text(size: 12pt)[#reviewerOne]],
 
         [],
         { if reviewerTwo != none [#text(size: 12pt)[#reviewerTwo]] },

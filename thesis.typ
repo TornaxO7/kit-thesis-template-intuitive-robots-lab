@@ -14,8 +14,6 @@
 #set page("a4", margin: 30mm)
 #set text(size: 12pt)
 
-// Address page
-#include "address.typ"
 #pagebreak()
 
 // Statutory Declaration
@@ -86,9 +84,7 @@
       h.location().page() == loc.page()
     ))
     #let last-heading = (
-      query(heading.where(level: 1))
-        .rev()
-        .find(h => h.location().page() == loc.page())
+      query(heading.where(level: 1)).rev().find(h => h.location().page() == loc.page())
     )
 
     #if not first-heading == none {
