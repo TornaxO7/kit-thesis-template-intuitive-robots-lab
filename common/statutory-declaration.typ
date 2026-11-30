@@ -1,25 +1,30 @@
 #import "../meta.typ": *
 
-#v(15cm)
+#v(8cm)
 
-#align(center)[*Statutory Declaration*]
+*Erklärung*
 
+#v(2em)
 
-#line(length: 100%, stroke: (thickness: 0.5pt))
-I hereby declare that I have developed and written the enclosed thesis completely
-by myself. I have not used any other than the aids that I have mentioned. I have
-marked all parts of the thesis that I have included from referenced literature, either in
-their original wording or paraphrasing their contents. I have followed the by-laws to
-implement scientific integrity at KIT.
+Ich versichere hiermit, dass ich die Arbeit selbstständig verfasst habe, keine anderen
+als die angegebenen Quellen und Hilfsmittel benutzt habe, die wörtlich oder inhaltlich
+übernommenen Stellen als solche kenntlich gemacht habe und die Satzung des Karls-
+ruher Instituts für Technologie zur Sicherung guter wissenschaftlicher Praxis beachtet
+habe.
 
-#pad(x: 1em, [*#statutoryDeclarationPlaceAndDate*])
+#v(3em)
 
-#v(2cm)
+#statutoryDeclarationPlaceAndDate
 
-#box(
-  width: 175pt,
-  [
-    #line(length: 100%, stroke: (thickness: 1pt, dash: "dotted"))
-    #align(center)[(#author)]
-  ]
-)
+#v(1cm)
+
+#align(right)[
+  #box(
+    width: 175pt,
+    [
+      #line(length: 100%, stroke: (thickness: 1pt))
+      #align(center)[(#author)]
+    ],
+  )
+]
+
